@@ -1,0 +1,268 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#071a26;
+    color:white;
+    line-height:1.7;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2070&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    font-size:1.6rem;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#7ceeff;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#7ceeff;
+}
+
+/* HERO CONTENT */
+
+.hero-content{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:4rem;
+    max-width:900px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:800px;
+    font-size:1.1rem;
+    color:#e4f6ff;
+    margin-bottom:35px;
+}
+
+.hero-btn{
+    padding:14px 36px;
+    border-radius:50px;
+    background:#00c2d1;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#00e0f0;
+    transform:translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+.section{
+    padding:100px 10%;
+    background:#0d2533;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+}
+
+.section h2{
+    font-size:2.8rem;
+    margin-bottom:30px;
+    color:#7ceeff;
+}
+
+.section-text{
+    margin-bottom:25px;
+    font-size:1.1rem;
+    color:#d9f4ff;
+}
+
+/* CARDS */
+
+.cards-section{
+    padding:100px 8%;
+    background:#071a26;
+}
+
+.cards-title{
+    text-align:center;
+    font-size:2.8rem;
+    margin-bottom:60px;
+    color:#7ceeff;
+}
+
+.cards-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#0f3042;
+    padding:35px;
+    border-radius:20px;
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#12394f;
+}
+
+.card h3{
+    margin-bottom:18px;
+    font-size:1.4rem;
+}
+
+.card p{
+    color:#d8f5ff;
+}
+
+/* FUTURE SECTION */
+
+.future-section{
+    height:70vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1974&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.future-overlay{
+    max-width:850px;
+}
+
+.future-overlay h2{
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+.future-overlay p{
+    font-size:1.15rem;
+    color:#ecfbff;
+}
+
+/* JOIN SECTION */
+
+.join-section{
+    padding:100px 10%;
+    text-align:center;
+    background:#0d2533;
+}
+
+.join-section h2{
+    font-size:2.8rem;
+    margin-bottom:25px;
+    color:#7ceeff;
+}
+
+.join-section p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:35px;
+    color:#d9f4ff;
+}
+
+.join-section button{
+    padding:15px 38px;
+    border:none;
+    border-radius:50px;
+    background:#00c2d1;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.join-section button:hover{
+    background:#00e0f0;
+    transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer{
+    padding:25px;
+    text-align:center;
+    background:#06131d;
+    color:#8fb8c9;
+    font-size:0.9rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-content h2{
+        font-size:2.5rem;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .section h2,
+    .cards-title,
+    .join-section h2,
+    .future-overlay h2{
+        font-size:2rem;
+    }
+}
